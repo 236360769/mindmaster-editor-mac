@@ -4,7 +4,7 @@
 
 ## 下载安装
 
-安装包作为 Release 附件提供，不放在仓库文件里。最新版本：**v1.3.0**
+安装包作为 Release 附件提供，不放在仓库文件里。最新版本：**v1.3.1**
 
 - [mindmaster-editor-macOS-arm64.zip](https://github.com/236360769/mindmaster-editor-mac/releases/latest/download/mindmaster-editor-macOS-arm64.zip)：Apple 芯片（M1 / M2 / M3 / M4）
 - [mindmaster-editor-macOS-x64.zip](https://github.com/236360769/mindmaster-editor-mac/releases/latest/download/mindmaster-editor-macOS-x64.zip)：Intel 芯片
@@ -25,6 +25,7 @@
 
 ## 版本记录
 
+- **v1.3.1**：修复看板连接线相对节点整体偏移、与节点边缘对不上的问题
 - **v1.3.0**：看板新增 5 种布局（左右放射 / 树状 / 文档树 / 组织架构 / 逻辑图）、3 种连线样式（曲线 / 折线 / 直线）、5 套配色主题
 - **v1.2.0**：新增思维导图看板；新增 PDF 导出设置（纸张大小、方向、页边距、分页方式、页脚页码）
 - **v1.1.0**：新增 PDF、Word、Markdown、Excel 导出；导出成功状态栏提示；版本号更新
